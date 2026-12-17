@@ -1,0 +1,109 @@
+{
+  "items": [
+    {
+      "id": "cartas-lina",
+      "title": "Cartas da avó Lina",
+      "year": 1958,
+      "type": "letters",
+      "condition": 5,
+      "significance": 10,
+      "tags": [
+        "family",
+        "migration"
+      ],
+      "sensitivity": "family"
+    },
+    {
+      "id": "foto-quintal",
+      "title": "Foto do quintal, 1962",
+      "year": 1962,
+      "type": "photo",
+      "condition": 4,
+      "significance": 9,
+      "tags": [
+        "family",
+        "house"
+      ],
+      "sensitivity": "family"
+    },
+    {
+      "id": "diario-viagem",
+      "title": "Diário de viagem",
+      "year": 1987,
+      "type": "diary",
+      "condition": 8,
+      "significance": 8,
+      "tags": [
+        "travel",
+        "youth"
+      ],
+      "sensitivity": "private"
+    },
+    {
+      "id": "receitas-mae",
+      "title": "Caderno de receitas da mãe",
+      "year": 1974,
+      "type": "notebook",
+      "condition": 6,
+      "significance": 9,
+      "tags": [
+        "food",
+        "family"
+      ],
+      "sensitivity": "public"
+    },
+    {
+      "id": "ingresso-cinema",
+      "title": "Ingresso de cinema",
+      "year": 1995,
+      "type": "ephemera",
+      "condition": 9,
+      "significance": 4,
+      "tags": [
+        "youth",
+        "city"
+      ],
+      "sensitivity": "public"
+    },
+    {
+      "id": "mapa-sitio",
+      "title": "Mapa desenhado do sítio",
+      "year": 1970,
+      "type": "drawing",
+      "condition": 5,
+      "significance": 7,
+      "tags": [
+        "house",
+        "land"
+      ],
+      "sensitivity": "family"
+    },
+    {
+      "id": "fita-festa",
+      "title": "Fita da festa de 80 anos",
+      "year": 2003,
+      "type": "audio",
+      "condition": 3,
+      "significance": 8,
+      "tags": [
+        "family",
+        "celebration"
+      ],
+      "sensitivity": "family"
+    },
+    {
+      "id": "certificado",
+      "title": "Certificado de datilografia",
+      "year": 1981,
+      "type": "document",
+      "condition": 9,
+      "significance": 5,
+      "tags": [
+        "work",
+        "youth"
+      ],
+      "sensitivity": "public"
+    }
+  ],
+  "select": 5
+}
